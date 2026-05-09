@@ -101,7 +101,9 @@ and **well-crafted user experiences**. Currently diving deep into the
   <img src="https://img.shields.io/badge/-frann__paviolo04-833AB4?style=for-the-badge&logo=instagram&logoColor=white&labelColor=C13584" height="38"/>
 </a>
 &nbsp;&nbsp;
-<img src="https://img.shields.io/badge/Discord-Coming%20Soon-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=404EED" height="38"/>
+<a href="https://discord.com/users/fep-dev">
+  <img src="https://img.shields.io/badge/Discord-fep--dev-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=404EED" height="38"/>
+</a>
 
 <br><br>
 
