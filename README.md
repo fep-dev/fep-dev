@@ -10,7 +10,7 @@
 <br>
 
 <!-- ═══════════════════════════════════════════════════════ TYPING -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=BBBBBB&center=true&vCenter=true&repeat=true&width=780&lines=Web+Developer+%F0%9F%8C%90;Automations+%26+Workflows+%E2%9A%99%EF%B8%8F;UX+%2F+UI+Designer+%F0%9F%8E%A8;Applied+Artificial+Intelligence+%F0%9F%A4%96;Building+the+future+from+%F0%9F%87%A6%F0%9F%87%B7)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=BBBBBB&center=true&vCenter=true&repeat=true&width=780&lines=AI+Full-Stack+Developer+%F0%9F%92%BB;Agentic+Workflows+%F0%9F%A4%96;AI+Automations+%E2%9A%A1;Web+Development+%26+Solutions+%F0%9F%8C%90;UX+%2F+UI+Design+%F0%9F%8E%A8)](https://git.io/typing-svg)
 
 <br>
 
@@ -23,7 +23,7 @@
 
 <br>
 
-![Focus](https://img.shields.io/badge/FOCUS-WEB%20%7C%20AUTOMATION%20%7C%20UX-555555?style=for-the-badge)
+![Focus](https://img.shields.io/badge/FOCUS-AI%20AGENTS%20%7C%20AI%20AUTOMATION%20%7C%20WEB%20%26%20SOLUTIONS-555555?style=for-the-badge)
 
 <br>
 
@@ -33,16 +33,16 @@
 
 ## &nbsp;👤 &nbsp;About Me
 
-I'm **Francisco Paviolo** — developer and designer in constant growth from 🇦🇷 **Argentina**.
+**Francisco Paviolo** · Independent **AI Full-Stack Developer** · Argentina 🇦🇷
 
-I specialize in building **functional web solutions**, **high-impact automations**  
-and **well-crafted user experiences**. Currently diving deep into the  
-**Artificial Intelligence** ecosystem and its real-world applications.
+I build practical systems at the intersection of AI and automation:
+
+**AI agents** that reason and act on real tasks<br>
+**Automations** that connect tools and remove manual steps<br>
+**Full-stack web solutions** that put both in front of users
 
 <br>
 
-> *"Believing creates reality; changing creates transformation."*
->
 > *"He who believes it, creates it..."*
 
 <br>
@@ -55,13 +55,13 @@ and **well-crafted user experiences**. Currently diving deep into the
 
 <br>
 
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-&nbsp;
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
 &nbsp;
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
 &nbsp;
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+&nbsp;
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3"/>
 &nbsp;
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
 &nbsp;
@@ -73,15 +73,21 @@ and **well-crafted user experiences**. Currently diving deep into the
 &nbsp;
 <img src="https://img.shields.io/badge/Claude%20Code-CC5500?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code"/>
 &nbsp;
-<img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT"/>
+<img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logoColor=white" alt="ChatGPT"/>
+&nbsp;
+<img src="https://img.shields.io/badge/Codex-0B7A5F?style=for-the-badge&logoColor=white" alt="Codex"/>
 &nbsp;
 <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Gemini"/>
 
 <br><br>
 
-<img src="https://img.shields.io/badge/Learning%20N8N-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="N8N"/>
+<img src="https://img.shields.io/badge/OpenCode-2C2C2C?style=for-the-badge&logo=opencode&logoColor=white" alt="OpenCode"/>
 &nbsp;
-<img src="https://img.shields.io/badge/UX%20%2F%20UI%20Design-2C2C2C?style=for-the-badge&logo=adobe&logoColor=white" alt="UX UI"/>
+<img src="https://img.shields.io/badge/Ollama-f0f0f0?style=for-the-badge&logo=ollama&logoColor=black" alt="Ollama"/>
+&nbsp;
+<img src="https://img.shields.io/badge/N8N-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="N8N"/>
+&nbsp;
+<img src="https://img.shields.io/badge/UX%20%2F%20UI%20Design-2C2C2C?style=for-the-badge&logoColor=white" alt="UX UI"/>
 
 <br><br>
 
@@ -119,13 +125,13 @@ and **well-crafted user experiences**. Currently diving deep into the
 
 <br>
 
-<img height="175em" src="https://github-readme-stats.vercel.app/api?username=fep-dev&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&border_color=3a3a3a&title_color=FFFFFF&icon_color=CCCCCC&bg_color=0d0d0d&text_color=AAAAAA"/>
+<img height="175em" src="https://github-stats-extended.vercel.app/api?username=fep-dev&show_icons=true&theme=github_dark&border_color=3a3a3a&title_color=FFFFFF&icon_color=CCCCCC&bg_color=0d0d0d&text_color=AAAAAA"/>
 &nbsp;
-<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fep-dev&layout=compact&langs_count=7&theme=github_dark&border_color=3a3a3a&title_color=FFFFFF&bg_color=0d0d0d&text_color=AAAAAA"/>
+<img height="175em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=fep-dev&layout=compact&langs_count=7&theme=github_dark&border_color=3a3a3a&title_color=FFFFFF&bg_color=0d0d0d&text_color=AAAAAA"/>
 
 <br><br>
 
-<img width="96%" src="https://github-readme-streak-stats.herokuapp.com/?user=fep-dev&theme=github-dark-blue&background=0d0d0d&border=3a3a3a&ring=FFFFFF&fire=CCCCCC&currStreakLabel=FFFFFF&sideLabels=AAAAAA&dates=666666&stroke=1c1c1c"/>
+<img width="96%" src="https://streak-stats.demolab.com/?user=fep-dev&theme=github-dark-blue&background=0d0d0d&border=3a3a3a&ring=FFFFFF&fire=CCCCCC&currStreakLabel=FFFFFF&sideLabels=AAAAAA&dates=666666&stroke=1c1c1c"/>
 
 <br><br>
 
