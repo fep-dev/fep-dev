@@ -10,7 +10,7 @@
 <br>
 
 <!-- ═══════════════════════════════════════════════════════ TYPING -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=BBBBBB&center=true&vCenter=true&repeat=true&width=780&lines=Desarrollador+Web+%F0%9F%8C%90;Automatizaciones+%26+Workflows+%E2%9A%99%EF%B8%8F;Dise%C3%B1ador+UX+%2F+UI+%F0%9F%8E%A8;Inteligencia+Artificial+Aplicada+%F0%9F%A4%96;Construyendo+el+futuro+desde+%F0%9F%87%A6%F0%9F%87%B7)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=BBBBBB&center=true&vCenter=true&repeat=true&width=780&lines=AI+Full-Stack+Developer+%F0%9F%92%BB;Agentes+de+IA+y+Workflows+%F0%9F%A4%96;Automatizaciones+con+IA+%E2%9A%A1;Desarrollo+Web+y+Soluciones+%F0%9F%8C%90;Dise%C3%B1o+UX+%2F+UI+%F0%9F%8E%A8)](https://git.io/typing-svg)
 
 <br>
 
@@ -23,7 +23,7 @@
 
 <br>
 
-![Enfoque](https://img.shields.io/badge/ENFOQUE-WEB%20%7C%20AUTOMATIZACI%C3%93N%20%7C%20UX-555555?style=for-the-badge)
+![Enfoque](https://img.shields.io/badge/ENFOQUE-AGENTES%20IA%20%7C%20AUTOMATIZACI%C3%93N%20CON%20IA%20%7C%20WEB%20Y%20SOLUCIONES-555555?style=for-the-badge)
 
 <br>
 
@@ -33,16 +33,16 @@
 
 ## &nbsp;👤 &nbsp;Sobre mí
 
-Soy **Francisco Paviolo** — desarrollador y diseñador en construcción constante desde 🇦🇷 **Argentina**.
+**Francisco Paviolo** · **AI Full-Stack Developer** independiente · Argentina 🇦🇷
 
-Me especializo en crear **soluciones web funcionales**, **automatizaciones de alto impacto**  
-y **experiencias de usuario bien diseñadas**. Actualmente explorando el ecosistema  
-de la **Inteligencia Artificial** y sus aplicaciones en proyectos reales.
+Construyo sistemas prácticos en la intersección entre IA y automatización:
+
+**Agentes de IA** que razonan y actúan sobre tareas reales<br>
+**Automatizaciones** que conectan herramientas y eliminan pasos manuales<br>
+**Soluciones web full-stack** que ponen ambos frente a los usuarios
 
 <br>
 
-> *"Creer da realidad; cambiar da transformación."*
->
 > *"El que lo cree, lo crea..."*
 
 <br>
@@ -55,13 +55,13 @@ de la **Inteligencia Artificial** y sus aplicaciones en proyectos reales.
 
 <br>
 
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-&nbsp;
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
 &nbsp;
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
 &nbsp;
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+&nbsp;
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3"/>
 &nbsp;
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
 &nbsp;
@@ -73,15 +73,21 @@ de la **Inteligencia Artificial** y sus aplicaciones en proyectos reales.
 &nbsp;
 <img src="https://img.shields.io/badge/Claude%20Code-CC5500?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code"/>
 &nbsp;
-<img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT"/>
+<img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logoColor=white" alt="ChatGPT"/>
+&nbsp;
+<img src="https://img.shields.io/badge/Codex-0B7A5F?style=for-the-badge&logoColor=white" alt="Codex"/>
 &nbsp;
 <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Gemini"/>
 
 <br><br>
 
-<img src="https://img.shields.io/badge/Aprendiendo%20N8N-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="N8N"/>
+<img src="https://img.shields.io/badge/OpenCode-2C2C2C?style=for-the-badge&logo=opencode&logoColor=white" alt="OpenCode"/>
 &nbsp;
-<img src="https://img.shields.io/badge/UX%20%2F%20UI%20Design-2C2C2C?style=for-the-badge&logo=adobe&logoColor=white" alt="UX UI"/>
+<img src="https://img.shields.io/badge/Ollama-f0f0f0?style=for-the-badge&logo=ollama&logoColor=black" alt="Ollama"/>
+&nbsp;
+<img src="https://img.shields.io/badge/N8N-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="N8N"/>
+&nbsp;
+<img src="https://img.shields.io/badge/UX%20%2F%20UI%20Design-2C2C2C?style=for-the-badge&logoColor=white" alt="UX UI"/>
 
 <br><br>
 
@@ -119,13 +125,13 @@ de la **Inteligencia Artificial** y sus aplicaciones en proyectos reales.
 
 <br>
 
-<img height="175em" src="https://github-readme-stats.vercel.app/api?username=fep-dev&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&border_color=3a3a3a&title_color=FFFFFF&icon_color=CCCCCC&bg_color=0d0d0d&text_color=AAAAAA"/>
+<img height="175em" src="https://github-stats-extended.vercel.app/api?username=fep-dev&show_icons=true&theme=github_dark&border_color=3a3a3a&title_color=FFFFFF&icon_color=CCCCCC&bg_color=0d0d0d&text_color=AAAAAA"/>
 &nbsp;
-<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fep-dev&layout=compact&langs_count=7&theme=github_dark&border_color=3a3a3a&title_color=FFFFFF&bg_color=0d0d0d&text_color=AAAAAA"/>
+<img height="175em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=fep-dev&layout=compact&langs_count=7&theme=github_dark&border_color=3a3a3a&title_color=FFFFFF&bg_color=0d0d0d&text_color=AAAAAA"/>
 
 <br><br>
 
-<img width="96%" src="https://github-readme-streak-stats.herokuapp.com/?user=fep-dev&theme=github-dark-blue&background=0d0d0d&border=3a3a3a&ring=FFFFFF&fire=CCCCCC&currStreakLabel=FFFFFF&sideLabels=AAAAAA&dates=666666&stroke=1c1c1c"/>
+<img width="96%" src="https://streak-stats.demolab.com/?user=fep-dev&theme=github-dark-blue&background=0d0d0d&border=3a3a3a&ring=FFFFFF&fire=CCCCCC&currStreakLabel=FFFFFF&sideLabels=AAAAAA&dates=666666&stroke=1c1c1c"/>
 
 <br><br>
 
