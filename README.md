@@ -101,10 +101,6 @@ I build practical systems at the intersection of AI and automation:
   <img src="https://img.shields.io/badge/-fep--dev-0a0a0a?style=for-the-badge&logo=github&logoColor=white&labelColor=1c1c1c" height="38"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://www.instagram.com/frann_paviolo04">
-  <img src="https://img.shields.io/badge/-frann__paviolo04-833AB4?style=for-the-badge&logo=instagram&logoColor=white&labelColor=C13584" height="38"/>
-</a>
-&nbsp;&nbsp;
 <a href="https://discord.com/users/fep-dev">
   <img src="https://img.shields.io/badge/Discord-fep--dev-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=404EED" height="38"/>
 </a>
