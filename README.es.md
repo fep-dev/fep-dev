@@ -33,7 +33,7 @@
 
 ## &nbsp;👤 &nbsp;Sobre mí
 
-**Francisco Paviolo** · **AI Full-Stack Developer** independiente · Argentina 🇦🇷
+**Francisco Paviolo** · **AI Developer** independiente · Argentina 🇦🇷
 
 Construyo sistemas prácticos en la intersección entre IA y automatización:
 
