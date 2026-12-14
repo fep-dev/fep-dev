@@ -10,7 +10,7 @@
 <br>
 
 <!-- ═══════════════════════════════════════════════════════ TYPING -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=BBBBBB&center=true&vCenter=true&repeat=true&width=780&lines=AI+Full-Stack+Developer+%F0%9F%92%BB;Agentic+Workflows+%F0%9F%A4%96;AI+Automations+%E2%9A%A1;Web+Development+%26+Solutions+%F0%9F%8C%90;UX+%2F+UI+Design+%F0%9F%8E%A8)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=BBBBBB&center=true&vCenter=true&repeat=true&width=780&lines=AI+Developer+%F0%9F%92%BB;Agentic+Workflows+%F0%9F%A4%96;AI+Automations+%E2%9A%A1;Web+Development+%26+Solutions+%F0%9F%8C%90;UX+%2F+UI+Design+%F0%9F%8E%A8)](https://git.io/typing-svg)
 
 <br>
 
